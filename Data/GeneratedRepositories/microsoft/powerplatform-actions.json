@@ -1,0 +1,68 @@
+{
+  "createdAt": "2020-08-06T19:28:51Z",
+  "description": "Power Platform GitHub Actions automate common build and deployment tasks related to Power Platform. This includes synchronization of solution metadata (a.k.a. solutions) between development environments and source control, generating build artifacts, deploying to downstream environments, provisioning/de-provisioning of environments, and the ability to perform static analysis checks against your solution using the PowerApps checker service.",
+  "fullName": "microsoft/powerplatform-actions",
+  "repositoryId": 285654377,
+  "hasIssues": true,
+  "homepage": "",
+  "isArchived": false,
+  "language": "TypeScript",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "powerplatform-actions",
+  "openIssuesCount": 56,
+  "owner": {
+    "id": "6154722",
+    "is_bot": false,
+    "login": "microsoft",
+    "type": "Organization",
+    "url": "https://github.com/microsoft"
+  },
+  "updatedAt": "2026-06-16T22:31:11Z",
+  "url": "https://github.com/microsoft/powerplatform-actions",
+  "codeOfConduct": {
+    "key": "other",
+    "name": "Other",
+    "url": "https://github.com/microsoft/powerplatform-actions/blob/main/CODE_OF_CONDUCT.md"
+  },
+  "forkCount": 88,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": true,
+  "isTemplate": false,
+  "latestRelease": {
+    "name": "Updated pac cli to 2.7, node to V24",
+    "tagName": "v1.9.2",
+    "url": "https://github.com/microsoft/powerplatform-actions/releases/tag/v1.9.2",
+    "publishedAt": "2026-05-14T01:37:10Z"
+  },
+  "primaryLanguage": {
+    "name": "TypeScript"
+  },
+  "securityPolicyUrl": "https://github.com/microsoft/powerplatform-actions/security/policy",
+  "stargazerCount": 292,
+  "watchers": {
+    "totalCount": 29
+  },
+  "topics": [
+    "powerplatform",
+    "github-actions"
+  ],
+  "languages": [
+    "TypeScript",
+    "JavaScript",
+    "Shell",
+    "Batchfile"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 321,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

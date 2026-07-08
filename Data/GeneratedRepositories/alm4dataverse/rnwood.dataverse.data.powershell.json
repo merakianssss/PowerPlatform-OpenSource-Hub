@@ -1,0 +1,65 @@
+{
+  "createdAt": "2023-06-03T13:34:00Z",
+  "description": "A PowerShell module for interacting with Microsoft Dataverse.",
+  "fullName": "ALM4Dataverse/Rnwood.Dataverse.Data.PowerShell",
+  "repositoryId": 649006450,
+  "hasIssues": true,
+  "homepage": "",
+  "isArchived": false,
+  "language": "C#",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "Rnwood.Dataverse.Data.PowerShell",
+  "openIssuesCount": 46,
+  "owner": {
+    "id": "274233328",
+    "is_bot": false,
+    "login": "ALM4Dataverse",
+    "type": "Organization",
+    "url": "https://github.com/ALM4Dataverse"
+  },
+  "updatedAt": "2026-06-09T09:21:47Z",
+  "url": "https://github.com/ALM4Dataverse/Rnwood.Dataverse.Data.PowerShell",
+  "codeOfConduct": null,
+  "forkCount": 3,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": false,
+  "isTemplate": false,
+  "latestRelease": {
+    "name": "3.0.3",
+    "tagName": "3.0.3",
+    "url": "https://github.com/ALM4Dataverse/Rnwood.Dataverse.Data.PowerShell/releases/tag/3.0.3",
+    "publishedAt": "2026-03-09T08:45:08Z"
+  },
+  "primaryLanguage": {
+    "name": "C#"
+  },
+  "securityPolicyUrl": null,
+  "stargazerCount": 21,
+  "watchers": {
+    "totalCount": 3
+  },
+  "topics": [
+    "d365",
+    "dataverse",
+    "powerapps",
+    "powershell"
+  ],
+  "languages": [
+    "C#",
+    "PowerShell",
+    "JavaScript"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 24,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

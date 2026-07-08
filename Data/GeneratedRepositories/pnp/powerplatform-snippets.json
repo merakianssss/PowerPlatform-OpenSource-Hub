@@ -1,0 +1,62 @@
+{
+  "createdAt": "2023-12-14T17:29:41Z",
+  "description": "Repository with snippets that can easily be used in some of the Power Platform products",
+  "fullName": "pnp/powerplatform-snippets",
+  "repositoryId": 731708025,
+  "hasIssues": true,
+  "homepage": "",
+  "isArchived": false,
+  "language": "HLSL",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "powerplatform-snippets",
+  "openIssuesCount": 8,
+  "owner": {
+    "id": "31443929",
+    "is_bot": false,
+    "login": "pnp",
+    "type": "Organization",
+    "url": "https://github.com/pnp"
+  },
+  "updatedAt": "2026-07-03T00:42:44Z",
+  "url": "https://github.com/pnp/powerplatform-snippets",
+  "codeOfConduct": null,
+  "forkCount": 71,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": false,
+  "isTemplate": false,
+  "latestRelease": null,
+  "primaryLanguage": {
+    "name": "HLSL"
+  },
+  "securityPolicyUrl": null,
+  "stargazerCount": 227,
+  "watchers": {
+    "totalCount": 20
+  },
+  "topics": [
+    "copilotstudio",
+    "hacktoberfest",
+    "powerapps",
+    "powerautomate",
+    "powerautomatedesktop",
+    "powerpages",
+    "powerplatform"
+  ],
+  "languages": [
+    "HLSL",
+    "FLUX"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 247,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

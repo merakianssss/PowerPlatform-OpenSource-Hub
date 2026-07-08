@@ -1,0 +1,60 @@
+{
+  "createdAt": "2023-03-27T10:28:05Z",
+  "description": "Collection of examples and demos from my Power Platform Blog",
+  "fullName": "wyattdave/Power-Platform",
+  "repositoryId": 619532893,
+  "hasIssues": true,
+  "homepage": "https://dev.to/wyattdave",
+  "isArchived": false,
+  "language": "HTML",
+  "license": null,
+  "name": "Power-Platform",
+  "openIssuesCount": 0,
+  "owner": {
+    "id": "7852579",
+    "is_bot": false,
+    "login": "wyattdave",
+    "type": "User",
+    "url": "https://github.com/wyattdave"
+  },
+  "updatedAt": "2026-06-24T16:12:26Z",
+  "url": "https://github.com/wyattdave/Power-Platform",
+  "codeOfConduct": null,
+  "forkCount": 3,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": false,
+  "isTemplate": false,
+  "latestRelease": null,
+  "primaryLanguage": {
+    "name": "HTML"
+  },
+  "securityPolicyUrl": null,
+  "stargazerCount": 50,
+  "watchers": {
+    "totalCount": 6
+  },
+  "topics": [
+    "copilotstudio",
+    "dataverse",
+    "lowcode",
+    "powerapps",
+    "powerautomate",
+    "powerplatform"
+  ],
+  "languages": [
+    "HTML",
+    "TypeScript",
+    "CSS",
+    "JavaScript",
+    "C#"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 56,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

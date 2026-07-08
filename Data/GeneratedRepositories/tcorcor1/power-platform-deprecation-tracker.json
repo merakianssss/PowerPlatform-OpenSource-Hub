@@ -1,0 +1,57 @@
+{
+  "createdAt": "2022-11-30T02:44:47Z",
+  "description": "Repo used for tracking changes on various Power Platform deprecation pages",
+  "fullName": "tcorcor1/power-platform-deprecation-tracker",
+  "repositoryId": 572323760,
+  "hasIssues": true,
+  "homepage": "",
+  "isArchived": false,
+  "language": "",
+  "license": null,
+  "name": "power-platform-deprecation-tracker",
+  "openIssuesCount": 0,
+  "owner": {
+    "id": "45568306",
+    "is_bot": false,
+    "login": "tcorcor1",
+    "type": "User",
+    "url": "https://github.com/tcorcor1"
+  },
+  "updatedAt": "2026-06-25T00:00:07Z",
+  "url": "https://github.com/tcorcor1/power-platform-deprecation-tracker",
+  "codeOfConduct": null,
+  "forkCount": 2,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": false,
+  "isTemplate": false,
+  "latestRelease": {
+    "name": "Power Platform deprecation update",
+    "tagName": "2026.6.25.3",
+    "url": "https://github.com/tcorcor1/power-platform-deprecation-tracker/releases/tag/2026.6.25.3",
+    "publishedAt": "2026-06-25T00:00:03Z"
+  },
+  "primaryLanguage": null,
+  "securityPolicyUrl": null,
+  "stargazerCount": 63,
+  "watchers": {
+    "totalCount": 54
+  },
+  "topics": [
+    "azure",
+    "dynamics365",
+    "powerplatform",
+    "dotnet",
+    "powerapps",
+    "powerautomate"
+  ],
+  "languages": [],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 117,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

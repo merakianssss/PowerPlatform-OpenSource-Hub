@@ -1,0 +1,78 @@
+{
+  "createdAt": "2018-09-25T09:28:30Z",
+  "description": "Orchestrate Geospatial (Meta)Data Management Workflows and Manage FAIR Services",
+  "fullName": "r-geoflow/geoflow",
+  "repositoryId": 150240006,
+  "hasIssues": true,
+  "homepage": "https://github.com/r-geoflow/geoflow/wiki",
+  "isArchived": false,
+  "language": "R",
+  "license": {
+    "key": "other",
+    "name": "Other",
+    "url": ""
+  },
+  "name": "geoflow",
+  "openIssuesCount": 24,
+  "owner": {
+    "id": "95278276",
+    "is_bot": false,
+    "login": "r-geoflow",
+    "type": "Organization",
+    "url": "https://github.com/r-geoflow"
+  },
+  "updatedAt": "2026-06-22T08:29:45Z",
+  "url": "https://github.com/r-geoflow/geoflow",
+  "codeOfConduct": {
+    "key": "contributor_covenant",
+    "name": "Contributor Covenant",
+    "url": "https://github.com/r-geoflow/geoflow/blob/master/CODE_OF_CONDUCT.md"
+  },
+  "forkCount": 16,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": false,
+  "isTemplate": false,
+  "latestRelease": {
+    "name": "1.3.0",
+    "tagName": "v1.3.0",
+    "url": "https://github.com/r-geoflow/geoflow/releases/tag/v1.3.0",
+    "publishedAt": "2026-06-22T08:30:30Z"
+  },
+  "primaryLanguage": {
+    "name": "R"
+  },
+  "securityPolicyUrl": null,
+  "stargazerCount": 64,
+  "watchers": {
+    "totalCount": 6
+  },
+  "topics": [
+    "r",
+    "geospatial",
+    "spatial",
+    "workflow",
+    "data",
+    "metadata",
+    "fair",
+    "inspire",
+    "iso",
+    "ogc",
+    "orchestrator",
+    "zenodo",
+    "dataverse",
+    "postgis",
+    "ocs"
+  ],
+  "languages": [
+    "R"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 5,
+  "hasHelpWantedIssues": true,
+  "openedToContributionsIssues": 5,
+  "popularityScore": 70,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

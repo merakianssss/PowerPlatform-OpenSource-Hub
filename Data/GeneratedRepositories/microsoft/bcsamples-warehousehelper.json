@@ -1,0 +1,69 @@
+{
+  "createdAt": "2023-05-15T19:39:00Z",
+  "description": "The Warehouse Helper sample consists of an AL extension, a Power App, and a Power Automate flow. The app can scan a barcode and attempt to map the value to a Business Central item's GTIN property.",
+  "fullName": "microsoft/bcsamples-warehousehelper",
+  "repositoryId": 641104517,
+  "hasIssues": true,
+  "homepage": "",
+  "isArchived": false,
+  "language": "AL",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "bcsamples-warehousehelper",
+  "openIssuesCount": 0,
+  "owner": {
+    "id": "6154722",
+    "is_bot": false,
+    "login": "microsoft",
+    "type": "Organization",
+    "url": "https://github.com/microsoft"
+  },
+  "updatedAt": "2026-06-29T09:43:19Z",
+  "url": "https://github.com/microsoft/bcsamples-warehousehelper",
+  "codeOfConduct": {
+    "key": "other",
+    "name": "Other",
+    "url": "https://github.com/microsoft/bcsamples-warehousehelper/blob/main/CODE_OF_CONDUCT.md"
+  },
+  "forkCount": 19,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": true,
+  "isTemplate": false,
+  "latestRelease": {
+    "name": "(preview) Warehouse Helper sample",
+    "tagName": "1.0.0",
+    "url": "https://github.com/microsoft/bcsamples-warehousehelper/releases/tag/1.0.0",
+    "publishedAt": "2023-05-17T14:15:31Z"
+  },
+  "primaryLanguage": {
+    "name": "AL"
+  },
+  "securityPolicyUrl": "https://github.com/microsoft/bcsamples-warehousehelper/security/policy",
+  "stargazerCount": 33,
+  "watchers": {
+    "totalCount": 6
+  },
+  "topics": [
+    "powerplatform",
+    "bcsamples",
+    "msdyn365bc",
+    "al",
+    "bcopensource"
+  ],
+  "languages": [
+    "AL",
+    "PowerShell"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 39,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

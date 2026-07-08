@@ -1,0 +1,83 @@
+{
+  "createdAt": "2011-10-14T21:44:30Z",
+  "description": "🌀 AI-native framework for building data portals. Scaffold a full portal from a brief and load datasets in minutes with agentic skills — any backend (CKAN, GitHub, Frictionless).",
+  "fullName": "datopian/portaljs",
+  "repositoryId": 2579069,
+  "hasIssues": true,
+  "homepage": "https://www.portaljs.com",
+  "isArchived": false,
+  "language": "TypeScript",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "portaljs",
+  "openIssuesCount": 80,
+  "owner": {
+    "id": "24832801",
+    "is_bot": false,
+    "login": "datopian",
+    "type": "Organization",
+    "url": "https://github.com/datopian"
+  },
+  "updatedAt": "2026-07-08T11:09:32Z",
+  "url": "https://github.com/datopian/portaljs",
+  "codeOfConduct": null,
+  "forkCount": 333,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": true,
+  "isTemplate": false,
+  "latestRelease": {
+    "name": "create-portaljs@0.6.0",
+    "tagName": "create-portaljs@0.6.0",
+    "url": "https://github.com/datopian/portaljs/releases/tag/create-portaljs%400.6.0",
+    "publishedAt": "2026-06-18T09:52:53Z"
+  },
+  "primaryLanguage": {
+    "name": "TypeScript"
+  },
+  "securityPolicyUrl": "https://github.com/datopian/portaljs/security/policy",
+  "stargazerCount": 2304,
+  "watchers": {
+    "totalCount": 95
+  },
+  "topics": [
+    "data-portal",
+    "ckan",
+    "nextjs",
+    "open-data-portal",
+    "data-mesh",
+    "datahub",
+    "open-data",
+    "openmetadata",
+    "dataverse",
+    "dkan",
+    "opendatasoft",
+    "socrata",
+    "ai",
+    "ai-agents",
+    "agent-skills",
+    "claude-code",
+    "mcp",
+    "skills"
+  ],
+  "languages": [
+    "TypeScript",
+    "JavaScript",
+    "Shell",
+    "CSS",
+    "Python",
+    "SCSS",
+    "Dockerfile"
+  ],
+  "openedGoodFirstIssues": 10,
+  "hasGoodFirstIssues": true,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 10,
+  "popularityScore": 2399,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

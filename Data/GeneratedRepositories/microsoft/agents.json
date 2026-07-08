@@ -1,0 +1,71 @@
+{
+  "createdAt": "2024-11-04T18:46:37Z",
+  "description": "The Microsoft 365 Agent SDK simplifies building full stack, multichannel, trusted agents for platforms including M365, Teams, Copilot Studio, and Webchat.",
+  "fullName": "microsoft/Agents",
+  "repositoryId": 883315339,
+  "hasIssues": true,
+  "homepage": "https://aka.ms/agentsdkdocs",
+  "isArchived": false,
+  "language": "TypeSpec",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "Agents",
+  "openIssuesCount": 138,
+  "owner": {
+    "id": "6154722",
+    "is_bot": false,
+    "login": "microsoft",
+    "type": "Organization",
+    "url": "https://github.com/microsoft"
+  },
+  "updatedAt": "2026-07-08T05:57:24Z",
+  "url": "https://github.com/microsoft/Agents",
+  "codeOfConduct": {
+    "key": "other",
+    "name": "Other",
+    "url": "https://github.com/microsoft/Agents/blob/main/CODE_OF_CONDUCT.md"
+  },
+  "forkCount": 322,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": true,
+  "isTemplate": false,
+  "latestRelease": null,
+  "primaryLanguage": {
+    "name": "TypeSpec"
+  },
+  "securityPolicyUrl": "https://github.com/microsoft/Agents/security/policy",
+  "stargazerCount": 988,
+  "watchers": {
+    "totalCount": 31
+  },
+  "topics": [
+    "agents",
+    "bot",
+    "botframework",
+    "copilot",
+    "copilotstudio",
+    "sdk",
+    "teams"
+  ],
+  "languages": [
+    "TypeSpec",
+    "PowerShell",
+    "Bicep",
+    "C#",
+    "Roff",
+    "HTML",
+    "JavaScript"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 1019,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

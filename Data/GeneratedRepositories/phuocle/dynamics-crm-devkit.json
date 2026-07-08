@@ -1,0 +1,72 @@
+{
+  "createdAt": "2018-03-02T09:47:37Z",
+  "description": "A collection of projects/items template for develop Dynamics 365 CRM/CDS/Dataverse",
+  "fullName": "phuocle/Dynamics-Crm-DevKit",
+  "repositoryId": 123561472,
+  "hasIssues": true,
+  "homepage": "",
+  "isArchived": false,
+  "language": "C#",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "Dynamics-Crm-DevKit",
+  "openIssuesCount": 0,
+  "owner": {
+    "id": "479729",
+    "is_bot": false,
+    "login": "phuocle",
+    "type": "User",
+    "url": "https://github.com/phuocle"
+  },
+  "updatedAt": "2026-07-04T10:05:19Z",
+  "url": "https://github.com/phuocle/Dynamics-Crm-DevKit",
+  "codeOfConduct": null,
+  "forkCount": 16,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": false,
+  "isTemplate": false,
+  "latestRelease": {
+    "name": "🚀 DynamicsCrm.DevKit v4.12.34.56",
+    "tagName": "v4.12.34.56",
+    "url": "https://github.com/phuocle/Dynamics-Crm-DevKit/releases/tag/v4.12.34.56",
+    "publishedAt": "2026-07-01T07:31:42Z"
+  },
+  "primaryLanguage": {
+    "name": "C#"
+  },
+  "securityPolicyUrl": null,
+  "stargazerCount": 77,
+  "watchers": {
+    "totalCount": 12
+  },
+  "topics": [
+    "dynamics-365",
+    "dynamics-crm",
+    "dynamics365",
+    "fetchxml",
+    "devkit",
+    "tools",
+    "crm",
+    "dataverse"
+  ],
+  "languages": [
+    "C#",
+    "TypeScript",
+    "JavaScript",
+    "PowerShell",
+    "Batchfile",
+    "HTML"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 89,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

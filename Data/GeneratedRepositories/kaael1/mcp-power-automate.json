@@ -1,0 +1,64 @@
+{
+  "createdAt": "2026-03-31T15:17:32Z",
+  "description": "Local Power Automate MCP server, browser extension, and installable Codex skill.",
+  "fullName": "kaael1/mcp-power-automate",
+  "repositoryId": 1197430189,
+  "hasIssues": true,
+  "homepage": "",
+  "isArchived": false,
+  "language": "TypeScript",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "mcp-power-automate",
+  "openIssuesCount": 3,
+  "owner": {
+    "id": "51300642",
+    "is_bot": false,
+    "login": "kaael1",
+    "type": "User",
+    "url": "https://github.com/kaael1"
+  },
+  "updatedAt": "2026-06-05T13:49:00Z",
+  "url": "https://github.com/kaael1/mcp-power-automate",
+  "codeOfConduct": null,
+  "forkCount": 10,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": false,
+  "isTemplate": false,
+  "latestRelease": null,
+  "primaryLanguage": {
+    "name": "TypeScript"
+  },
+  "securityPolicyUrl": null,
+  "stargazerCount": 18,
+  "watchers": {
+    "totalCount": 1
+  },
+  "topics": [
+    "automation",
+    "browser-extension",
+    "codex",
+    "mcp",
+    "model-context-protocol",
+    "power-automate",
+    "skills"
+  ],
+  "languages": [
+    "TypeScript",
+    "JavaScript",
+    "CSS",
+    "HTML"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 19,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

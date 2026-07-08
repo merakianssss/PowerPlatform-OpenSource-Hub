@@ -1,0 +1,69 @@
+{
+  "createdAt": "2018-12-13T05:33:24Z",
+  "description": "This is a repository for Microsoft Power Automate, Power Apps, and Azure Logic Apps connectors",
+  "fullName": "microsoft/PowerPlatformConnectors",
+  "repositoryId": 161588836,
+  "hasIssues": true,
+  "homepage": "https://aka.ms/connectors",
+  "isArchived": false,
+  "language": "C#",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "PowerPlatformConnectors",
+  "openIssuesCount": 344,
+  "owner": {
+    "id": "6154722",
+    "is_bot": false,
+    "login": "microsoft",
+    "type": "Organization",
+    "url": "https://github.com/microsoft"
+  },
+  "updatedAt": "2026-07-07T02:46:51Z",
+  "url": "https://github.com/microsoft/PowerPlatformConnectors",
+  "codeOfConduct": {
+    "key": "other",
+    "name": "Other",
+    "url": "https://github.com/microsoft/.github/blob/main/CODE_OF_CONDUCT.md"
+  },
+  "forkCount": 1433,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": true,
+  "isTemplate": false,
+  "latestRelease": null,
+  "primaryLanguage": {
+    "name": "C#"
+  },
+  "securityPolicyUrl": "https://github.com/microsoft/PowerPlatformConnectors/security/policy",
+  "stargazerCount": 1269,
+  "watchers": {
+    "totalCount": 56
+  },
+  "topics": [
+    "microsoft",
+    "connector",
+    "power-platform",
+    "logicapps",
+    "powerapps",
+    "powerautomate",
+    "hacktoberfest"
+  ],
+  "languages": [
+    "C#",
+    "Python",
+    "PowerShell",
+    "Shell",
+    "ASP.NET"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 1325,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

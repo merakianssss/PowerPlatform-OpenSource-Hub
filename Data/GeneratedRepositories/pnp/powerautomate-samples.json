@@ -1,0 +1,57 @@
+{
+  "createdAt": "2021-04-19T05:18:05Z",
+  "description": "Contains curated community samples for Microsoft Power Automate",
+  "fullName": "pnp/powerautomate-samples",
+  "repositoryId": 359337313,
+  "hasIssues": true,
+  "homepage": "https://aka.ms/powerplatform-samples",
+  "isArchived": false,
+  "language": "",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "powerautomate-samples",
+  "openIssuesCount": 14,
+  "owner": {
+    "id": "31443929",
+    "is_bot": false,
+    "login": "pnp",
+    "type": "Organization",
+    "url": "https://github.com/pnp"
+  },
+  "updatedAt": "2026-07-02T11:27:23Z",
+  "url": "https://github.com/pnp/powerautomate-samples",
+  "codeOfConduct": {
+    "key": "other",
+    "name": "Other",
+    "url": "https://github.com/pnp/powerautomate-samples/blob/main/CODE_OF_CONDUCT.md"
+  },
+  "forkCount": 138,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": true,
+  "isTemplate": false,
+  "latestRelease": null,
+  "primaryLanguage": null,
+  "securityPolicyUrl": "https://github.com/pnp/powerautomate-samples/security/policy",
+  "stargazerCount": 346,
+  "watchers": {
+    "totalCount": 20
+  },
+  "topics": [
+    "powerautomate",
+    "powerplatform",
+    "hacktoberfest"
+  ],
+  "languages": [],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 366,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

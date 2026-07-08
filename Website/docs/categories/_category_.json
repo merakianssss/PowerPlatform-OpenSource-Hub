@@ -1,0 +1,8 @@
+{
+  "label": "Categories",
+  "position": 3,
+  "link": {
+    "type": "doc",
+    "id": "categories/index"
+  }
+}

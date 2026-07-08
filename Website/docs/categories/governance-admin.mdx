@@ -1,0 +1,16 @@
+---
+sidebar_position: 10
+sidebar_label: Governance and Admin
+description: "Open-source Power Platform governance and admin projects: tenant management, environment operations, security, and compliance tools for admins and COE teams."
+---
+
+import CategoryRepositoryList from '../../src/components/CategoryRepositoryList';
+import { getCategoryTaxonomy } from '../../src/data/taxonomy';
+
+export const category = getCategoryTaxonomy('governance-admin');
+
+# {category.label}
+
+{category.description}
+
+<CategoryRepositoryList categoryId="governance-admin" />

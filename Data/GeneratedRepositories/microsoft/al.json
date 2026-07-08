@@ -1,0 +1,65 @@
+{
+  "createdAt": "2016-11-25T15:23:10Z",
+  "description": "Home of the Dynamics 365 Business Central AL Language extension for Visual Studio Code. Used to track issues regarding the latest version of the AL compiler and developer tools available in the Visual Studio Code Marketplace or as part of the AL Developer Preview builds for Dynamics 365 Business Central.",
+  "fullName": "microsoft/AL",
+  "repositoryId": 74768993,
+  "hasIssues": true,
+  "homepage": "",
+  "isArchived": false,
+  "language": "PowerShell",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "url": "https://api.github.com/licenses/mit"
+  },
+  "name": "AL",
+  "openIssuesCount": 148,
+  "owner": {
+    "id": "6154722",
+    "is_bot": false,
+    "login": "microsoft",
+    "type": "Organization",
+    "url": "https://github.com/microsoft"
+  },
+  "updatedAt": "2026-07-08T08:53:08Z",
+  "url": "https://github.com/microsoft/AL",
+  "codeOfConduct": {
+    "key": "other",
+    "name": "Other",
+    "url": "https://github.com/microsoft/.github/blob/main/CODE_OF_CONDUCT.md"
+  },
+  "forkCount": 279,
+  "fundingLinks": [],
+  "isSecurityPolicyEnabled": true,
+  "isTemplate": false,
+  "latestRelease": null,
+  "primaryLanguage": {
+    "name": "PowerShell"
+  },
+  "securityPolicyUrl": "https://github.com/microsoft/AL/security/policy",
+  "stargazerCount": 872,
+  "watchers": {
+    "totalCount": 158
+  },
+  "topics": [
+    "al-language",
+    "dynamics-365",
+    "visual-studio-code",
+    "dynamics-365-business-central",
+    "dynamics-365-bc",
+    "bcopensource"
+  ],
+  "languages": [
+    "PowerShell",
+    "JavaScript"
+  ],
+  "openedGoodFirstIssues": 0,
+  "hasGoodFirstIssues": false,
+  "openedHelpWantedIssues": 0,
+  "hasHelpWantedIssues": false,
+  "openedToContributionsIssues": 0,
+  "popularityScore": 1030,
+  "_schemaVersion": "1.0.0",
+  "_generatedAt": "2026-07-08T11:37:25.391Z",
+  "_workflowRunId": "28939595469"
+}

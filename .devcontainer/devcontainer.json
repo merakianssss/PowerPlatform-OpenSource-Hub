@@ -1,0 +1,19 @@
+{
+	"image": "mcr.microsoft.com/devcontainers/universal:2",
+	"features": {
+		"ghcr.io/devcontainers/features/powershell:1": {}
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"GitHub.copilot-chat",
+				"github.vscode-github-actions",
+				"pspester.pester-test",
+				"ritwickdey.LiveServer",
+				"ms-vscode.powershell",
+				"ms-playwright.playwright"
+			]
+		}
+	},
+	"postCreateCommand": "npm install -g depcheck && cd Website/tests/user_interface && npm install @playwright/test && npx playwright install --with-deps --force && npx playwright install msedge --force && npx playwright install chrome --force"
+}
